@@ -18,7 +18,7 @@ It should be already installed.
 `pipx install open-webui`
 ### Ensure path for installed app:
 `pipx ensurepath`
-# ### Run open-webui:
+### Run open-webui:
 `open-webui serve`
 ### Open in browser:
 `localhost:8080`
