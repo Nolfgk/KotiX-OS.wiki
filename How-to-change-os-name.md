@@ -1,8 +1,12 @@
 # Welcome to the KotiX wiki!
 ### See current os name:
-`cat /etc/os-release`
+```
+cat /etc/os-release
+```
 ### Edit file with nano:
-* `nano /etc/os-release`
+```
+nano /etc/os-release
+```
 
 You can get something like
 * **PRETTY_NAME="kotix-os-live 2024.11.15 gnome (Cubic 2024-11-15 15:01)"**
