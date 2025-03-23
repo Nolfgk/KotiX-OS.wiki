@@ -24,6 +24,10 @@ sudo apt install pipx
 ```
 pipx install open-webui
 ```
+In case any errors with python version, try:
+```
+pipx install --fetch-missing-python --python 3.11 open-webui
+```
 ### Ensure path for installed app:
 ```
 pipx ensurepath
