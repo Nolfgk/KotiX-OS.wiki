@@ -2,29 +2,45 @@
 [Ollama github manual](https://github.com/ollama/ollama)
 
 ### Install ollama:
-`curl -fsSL https://ollama.com/install.sh | sh`
+```
+curl -fsSL https://ollama.com/install.sh | sh
+```
 
 It should be already installed.
 
 ### Then execute in terminal:
-`ollama run deepseek-r1:14b`
+```
+ollama run deepseek-r1:14b
+```
 # Open-webui
 
 [Open-webui github manual](https://github.com/open-webui/open-webui/blob/main/README.md)
 
 ### Install pipx:
-`sudo apt install pipx`
+```
+sudo apt install pipx
+```
 ### Install open-webui:
-`pipx install open-webui`
+```
+pipx install open-webui
+```
 ### Ensure path for installed app:
-`pipx ensurepath`
+```
+pipx ensurepath
+```
 ### Run open-webui:
-`open-webui serve`
+```
+open-webui serve
+```
 ### Open in browser:
-`localhost:8080`
+```
+localhost:8080
+```
 ![Screenshot From 2025-03-21 21-35-02](https://github.com/user-attachments/assets/f32c01de-9ce6-4b10-861a-f19f568257fe)
 ### To stop, in terminal press:
-`ctrl+c`
+```
+ctrl+c
+```
 
 
 
