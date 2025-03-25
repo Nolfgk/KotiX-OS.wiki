@@ -8,6 +8,10 @@ curl -fsSL https://ollama.com/install.sh | sh
 
 It should be already installed.
 
+If ollama is not running - execute:
+```
+ollama serve
+```
 ### Then execute in terminal:
 ```
 ollama run deepseek-r1:14b
