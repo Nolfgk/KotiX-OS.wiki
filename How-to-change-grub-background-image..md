@@ -13,3 +13,5 @@ There are several places where it can be configured, refer to this guide if any 
 
 After changes execute:
 `sudo update-grub`
+
+<img width="1344" height="768" alt="kotix_dark" src="https://github.com/user-attachments/assets/ae6134e7-b868-4935-80ac-d68f0751ce39" />
