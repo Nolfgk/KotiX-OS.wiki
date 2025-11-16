@@ -7,8 +7,6 @@ Grub image showed during OS selection screen can be configured here:
 
 Change "WALLPAPER" to path to your image. (I use png)
 
-There are several places where it can be configured, refer to this guide if any issues.
-
-`cat /usr/share/desktop-base/grub_background.sh`  - to see file content
+There are several places where it can be configured, refer to this guide if any issues:
 
 [How to Change GRUB Splash Image, Background, Font Color on Your Linux](url)
