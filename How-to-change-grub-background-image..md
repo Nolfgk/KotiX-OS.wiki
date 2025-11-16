@@ -10,3 +10,6 @@ Change "WALLPAPER" to path to your image. (I use png)
 There are several places where it can be configured, refer to this guide if any issues:
 
 [How to Change GRUB Splash Image, Background, Font Color on Your Linux](url)
+
+After changes execute:
+`sudo update-grub`
