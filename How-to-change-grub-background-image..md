@@ -1,0 +1,12 @@
+Grub image showed during OS selection screen can be configured here:
+`cat /usr/share/desktop-base/grub_background.sh`  - to see file content
+
+<img width="731" height="101" alt="image" src="https://github.com/user-attachments/assets/57a129a9-606a-473b-b6a2-4d41168a6acc" />
+
+`sudo nano /usr/share/desktop-base/grub_background.sh`  - to modify file content
+
+Change "WALLPAPER" to path to your image. (I use png)
+
+There are several placec where it can be configured, refer to this guide if any issues.
+`cat /usr/share/desktop-base/grub_background.sh`  - to see file content
+[How to Change GRUB Splash Image, Background, Font Color on Your Linux](url)
